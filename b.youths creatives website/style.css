@@ -1,0 +1,249 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.logo img {
+  width: 150px;
+  height: 200;
+}
+
+.logo img:hover {
+  transform: rotate(5deg) scale(1.1);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+  background: #2575fc;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1.2rem;
+  font-weight: 600;
+  position: relative;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #ffdd57;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffdd57;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Hero Section */
+.hero {
+  background: url('hero-image.jpg') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  background: rgba(0,0,0,0.6);
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  animation: pulse 2s infinite;
+}
+
+/* Sections */
+section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  color: #6a11cb;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #2575fc;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* Activities List */
+#activities ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#activities li {
+  background: #e3f2fd;
+  margin: 0.7rem 0;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+#activities li:hover {
+  transform: translateX(10px);
+  background: #bbdefb;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.8rem;
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #6a11cb;
+}
+
+/* Footer */
+footer {
+  background: #6a11cb;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.whatsapp-float {
+   position: fixed; 
+   bottom: 20px; 
+   right: 20px; 
+   background-color: #25d366; /* WhatsApp green */ 
+   color: white; 
+   padding: 12px 18px; 
+   border-radius: 50px; 
+   text-decoration: none; 
+   font-weight: bold; 
+   box-shadow: 2px 2px 5px rgba(0,0,0,0.3); 
+   display: flex; 
+   align-items: center; 
+   gap: 8px; 
+  }
+  .whatsapp-float i { 
+    font-size: 20px; 
+  } 
+  /* Hover effect */ 
+  .whatsapp-float:hover { 
+    background-color: #1ebe5d; /* darker green */ 
+    transform: scale(1.05); /* slightly bigger */ 
+    transition: 0.3s ease; 
+  }
+  .register-icon { 
+    text-align: center; 
+    margin: 40px 0; 
+  } 
+  .register-icon a { 
+    display: inline-block; 
+    background-color: #007bff; /* blue */ 
+    color: white; 
+    padding: 12px 20px; 
+    border-radius: 50px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 16px; 
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3); 
+    transition: 0.3s ease; 
+  }
+  .register-icon a:hover { 
+    background-color: #0056b3; 
+    transform: scale(1.05);
+   } 
+   .register-icon i 
+   { 
+    margin-right: 8px; font-size: 20px; 
+  }
